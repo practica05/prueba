@@ -86,8 +86,8 @@ const QUESTIONS = [
   },
   {
     "q": "¿Cuál es la visión de EPA?",
-    "a": "Ser la red de súper ferreterías líder en satisfacción de los clientes, colaboradores, accionistas, proveedores y comunidades donde operamos.",
-    "o": ["Ser la red de súper ferreterías líder en satisfacción de los clientes, colaboradores, accionistas, proveedores y comunidades donde operamos.", "Ser la red de súper ferreterías líder en ventas y precios para clientes, colaboradores, accionistas, proveedores y comunidades donde operamos.", "Ser la red de súper ferreterías líder en satisfacción de clientes y colaboradores en todos los países donde operamos.", "Ser la red de súper ferreterías líder en servicio y calidad para clientes, proveedores y comunidades donde operamos."]
+    "a": "Ser la red de súper ferreterías líder en satisfacción de nuestros clientes, colaboradores, accionistas, proveedores y comunidades donde operamos.",
+    "o": ["Ser la red de súper ferreterías líder en satisfacción de nuestros clientes, colaboradores, accionistas, proveedores y comunidades donde operamos.", "Ser la red de súper ferreterías líder en ventas y precios para clientes, colaboradores, accionistas, proveedores y comunidades donde operamos.", "Ser la red de súper ferreterías líder en satisfacción de clientes y colaboradores en todos los países donde operamos.", "Ser la red de súper ferreterías líder en servicio y calidad para clientes, proveedores y comunidades donde operamos."]
   },
   {
     "q": "¿Qué es una rebaja a cero?",
